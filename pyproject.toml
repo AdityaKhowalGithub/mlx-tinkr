@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools==84.2.1"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="mlx-tinkr"
+readme="README.md"
+version="0.8.0"
+description="Local SFT and policy gradients on Apple Silicon"
+requires-python=">=3.12,<3.13"
+dependencies=["numpy==2.5.5","mlx==0.32.4","mlx-metal==0.32.4","tokenizers==0.23.3"]
+[project.optional-dependencies]
+language=["mlx-lm==0.32.2"]
+inkling=["mlx-vlm @ git+https://github.com/Blaizzy/mlx-vlm.git@d998a6207b7dc613b52618646dbea13a4799f7ca","transformers==5.24.0"]
+[project.scripts]
+macfit="macfit.cli:main"
+mlx-tinkr="macfit.cli:main"
+[tool.setuptools.package-data]
+macfit=["small.rs"]

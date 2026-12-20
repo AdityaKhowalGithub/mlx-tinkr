@@ -1,0 +1,4 @@
+include README.md SECURITY.md verify.py
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include proofs *.smt2 *.md

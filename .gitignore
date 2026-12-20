@@ -1,0 +1,27 @@
+# Source-only publication. Keep outputs and local configuration outside Git.
+*
+!*/
+!.gitignore
+!README.md
+!SECURITY.md
+!MANIFEST.in
+!pyproject.toml
+!setup.py
+!/src/macfit/*.py
+!/src/macfit/*.rs
+!/tests/test_*.py
+!/examples/*.py
+!/proofs/*.md
+!/proofs/*.smt2
+!/verify.py
+.env*
+.venv/
+venv/
+__pycache__/
+build/
+dist/
+*.egg-info/
+**/models/
+**/runs/
+**/cache/
+.DS_Store
